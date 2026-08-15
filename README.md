@@ -23,7 +23,7 @@ An intelligent resume analyzer powered by NVIDIA AI that extracts information fr
 ai-resume-analyzer/
 ├── app/
 │   ├── main.py           # FastAPI application entry point
-│   ├── ai_analyzer.py    # NVIDIA AI integration
+│   ├── ai_analyzer.py    # AI Engine / LLM Integration
 │   ├── resume_parser.py  # PDF/DOCX text extraction
 │   ├── models.py         # Pydantic data models
 │   └── config.py         # Configuration management
