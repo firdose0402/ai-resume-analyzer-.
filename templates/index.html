@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Resume Analyzer</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>AI Resume Analyzer</h1>
+            <p>Powered by NVIDIA AI</p>
+        </header>
+
+        <main>
+            <section class="upload-section">
+                <div class="upload-area" id="uploadArea">
+                    <input type="file" id="fileInput" accept=".pdf,.docx" hidden>
+                    <div class="upload-icon">📄</div>
+                    <h2>Upload Your Resume</h2>
+                    <p>Drag & drop a PDF or DOCX file, or click to browse</p>
+                    <button class="btn btn-primary" id="browseBtn">Choose File</button>
+                </div>
+                <div class="file-info" id="fileInfo" hidden>
+                    <span id="fileName"></span>
+                    <button class="btn btn-secondary" id="removeFile">Remove</button>
+                </div>
+                <button class="btn btn-primary btn-large" id="analyzeBtn" disabled>Analyze Resume</button>
+            </section>
+
+            <section class="loading-section" id="loadingSection" hidden>
+                <div class="spinner"></div>
+                <h3>Analyzing your resume...</h3>
+                <p>This may take a moment</p>
+            </section>
+
+            <section class="results-section" id="resultsSection" hidden>
+                <div class="scores-header">
+                    <div class="score-card">
+                        <div class="score-circle" id="atsScoreCircle">
+                            <span class="score-value" id="atsScoreValue">0</span>
+                        </div>
+                        <div class="score-label">ATS Score</div>
+                    </div>
+                    <div class="score-card">
+                        <div class="score-circle" id="overallScoreCircle">
+                            <span class="score-value" id="overallScoreValue">0</span>
+                        </div>
+                        <div class="score-label">Overall Score</div>
+                    </div>
+                </div>
+
+                <div class="results-grid">
+                    <div class="result-card">
+                        <h3>Technical Skills</h3>
+                        <div class="skills-container" id="technicalSkills"></div>
+                    </div>
+                    <div class="result-card">
+                        <h3>Soft Skills</h3>
+                        <div class="skills-container" id="softSkills"></div>
+                    </div>
+                    <div class="result-card">
+                        <h3>Education</h3>
+                        <div id="education"></div>
+                    </div>
+                    <div class="result-card">
+                        <h3>Certifications</h3>
+                        <div id="certifications"></div>
+                    </div>
+                    <div class="result-card">
+                        <h3>Projects</h3>
+                        <div id="projects"></div>
+                    </div>
+                    <div class="result-card">
+                        <h3>Work Experience</h3>
+                        <div id="workExperience"></div>
+                    </div>
+                </div>
+
+                <div class="results-grid">
+                    <div class="result-card full-width">
+                        <h3>Recommended Job Roles</h3>
+                        <div class="tags-container" id="jobRoles"></div>
+                    </div>
+                    <div class="result-card full-width">
+                        <h3>Recommended Skills to Learn</h3>
+                        <div class="tags-container" id="recommendedSkills"></div>
+                    </div>
+                    <div class="result-card full-width">
+                        <h3>Missing Skills</h3>
+                        <div class="tags-container" id="missingSkills"></div>
+                    </div>
+                </div>
+
+                <div class="results-grid">
+                    <div class="result-card">
+                        <h3>Strengths</h3>
+                        <ul id="strengths"></ul>
+                    </div>
+                    <div class="result-card">
+                        <h3>Areas for Improvement</h3>
+                        <ul id="weaknesses"></ul>
+                    </div>
+                </div>
+
+                <div class="result-card full-width">
+                    <h3>Improvement Suggestions</h3>
+                    <ol id="improvements"></ol>
+                </div>
+            </section>
+
+            <section class="error-section" id="errorSection" hidden>
+                <div class="error-message" id="errorMessage"></div>
+                <button class="btn btn-primary" id="retryBtn">Try Again</button>
+            </section>
+        </main>
+    </div>
+    <script src="/static/script.js"></script>
+</body>
+</html>
