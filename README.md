@@ -62,8 +62,7 @@ ai-resume-analyzer/
 4. **Configure environment:**
    ```bash
    copy .env.example .env
-   # Edit .env and add your NVIDIA_API_KEY
-   ```
+   # Edit .env and add your_API_KEY
 
 5. **Run the application:**
    ```bash
@@ -79,8 +78,8 @@ ai-resume-analyzer/
 
 | Variable | Description | Default |
 |----------|-------------|---------|
-| `NVIDIA_API_KEY` | Your NVIDIA API key | Required |
-| `NVIDIA_BASE_URL` | NVIDIA API base URL | `https://integrate.api.nvidia.com/v1` |
+| `NVIDIA_API_KEY` | Your API key | Required |
+| `NVIDIA_BASE_URL` | API base URL | `https://integrate.api.nvidia.com/v1` |
 | `NVIDIA_MODEL` | Model to use | `meta/llama-3.1-8b-instruct` |
 
 ## API Endpoints
