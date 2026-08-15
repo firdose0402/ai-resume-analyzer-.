@@ -9,14 +9,14 @@ from app.models import ResumeAnalysis, Skill
 class AIAnalyzer:
     def __init__(self):
         self.client = OpenAI(
-            api_key=settings.NVIDIA_API_KEY,
+            api_key=settings.API_KEY,
             base_url=settings.NVIDIA_BASE_URL
         )
         self.model = settings.NVIDIA_MODEL
 
     def analyze_resume(self, resume_text: str) -> ResumeAnalysis:
-        if not settings.NVIDIA_API_KEY:
-            raise ValueError("NVIDIA_API_KEY not configured")
+        if not settings.your API_KEY:
+            raise ValueError("your_API_KEY not configured")
 
         prompt = self._build_analysis_prompt(resume_text)
 
