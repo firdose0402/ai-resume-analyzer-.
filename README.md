@@ -79,7 +79,7 @@ ai-resume-analyzer/
 | Variable | Description | Default |
 |----------|-------------|---------|
 | `NVIDIA_API_KEY` | Your API key | Required |
-| `NVIDIA_BASE_URL` | API base URL | `https://integrate.api.nvidia.com/v1` |
+| `NVIDIA_BASE_URL` | API base URL | 
 | `NVIDIA_MODEL` | Model to use | `meta/llama-3.1-8b-instruct` |
 
 ## API Endpoints
